@@ -1,6 +1,7 @@
 Editing the project json!
 
 Example Json:
+```
 {
   "name": "temp",
   "is_public": true,
@@ -29,3 +30,4 @@ Example Json:
     }
   ]
 }
+```
